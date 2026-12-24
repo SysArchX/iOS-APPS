@@ -11,3 +11,10 @@
 .cxx/
 *.apk
 *.aab
+
+# Projeto aninhado Calculadora
+/Calculadora/local.properties
+/Calculadora/.gradle/
+/Calculadora/.kotlin/
+/Calculadora/build/
+/Calculadora/app/build/

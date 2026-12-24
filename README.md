@@ -63,3 +63,14 @@ export ANDROID_HOME=/home/lazaro/android-sdk
 
 Projeto não oficial, sem vínculo com a Apple. Apple, iOS e os nomes de recursos são marcas da Apple Inc.
 Os assets (fonte, ícones e sons) foram fornecidos no pacote local `iOS-ASSETS` para uso neste projeto.
+
+---
+
+## Outros apps neste repositório
+
+| Pasta | App | Pacote | Release |
+|---|---|---|---|
+| `Calculadora/` | **Calculadora** (iOS 27) | `com.SysArchX.calculadora` | `Calculadora v1.0.0` (`Calculadora-v1.0.0.apk`) |
+
+A Calculadora mantém o projeto Ajustes na raiz intacto e possui seu próprio
+`UI_BLUEPRINT.md`, `README.md` e build Gradle em `Calculadora/`.
